@@ -20,7 +20,7 @@ openai
 langchain-groq
 duckduckgo-search
 pymupdf
-arxiv
+arxiv==1.4.8
 wikipedia
 mysql-connector-python
 SQLAlchemy
